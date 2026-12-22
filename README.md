@@ -1,5 +1,5 @@
 # Student_pass_preditor
-##Summary
+## Summary
 This project uses AI to predict whether a student will pass or fail based on study hours and sleep hours. I used k-Nearest Neighbours (k-NN) to compare a new student with old students and predict the result from the closest students. The accuracy on test data was about 85%.
 
 Problem
